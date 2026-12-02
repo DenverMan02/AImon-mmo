@@ -43,7 +43,243 @@
     "MONSTER",
     "GRASS"
   ],
-  "forms": {
+  "forms": [
     "DEFAULT"
-  }
+  ],
+  "height": {
+    "value": 0.7,
+    "unit": "m"
+  },
+  "weight": {
+    "value": 6.9,
+    "unit": "kg"
+  },
+  "genderRatio": {
+    "malePercent": 87.5,
+    "femalePercent": 12.5
+  },
+  "catchRate": 45,
+  "baseExperience": 64,
+  "evYield": {
+    "specialAttack": 1
+  },
+  "eggCycles": 20,
+  "baseFriendship": 50,
+  "learnsets": {
+    "SCARLET_VIOLET": {
+      "levelUp": [
+        {
+          "level": 1,
+          "move": "GROWL"
+        },
+        {
+          "level": 1,
+          "move": "TACKLE"
+        },
+        {
+          "level": 3,
+          "move": "VINE_WHIP"
+        },
+        {
+          "level": 6,
+          "move": "GROWTH"
+        },
+        {
+          "level": 9,
+          "move": "LEECH_SEED"
+        },
+        {
+          "level": 12,
+          "move": "RAZOR_LEAF"
+        },
+        {
+          "level": 15,
+          "move": "POISON_POWDER"
+        },
+        {
+          "level": 15,
+          "move": "SLEEP_POWDER"
+        },
+        {
+          "level": 18,
+          "move": "SEED_BOMB"
+        },
+        {
+          "level": 21,
+          "move": "TAKE_DOWN"
+        },
+        {
+          "level": 24,
+          "move": "SWEET_SCENT"
+        },
+        {
+          "level": 27,
+          "move": "SYNTHESIS"
+        },
+        {
+          "level": 30,
+          "move": "WORRY_SEED"
+        },
+        {
+          "level": 33,
+          "move": "POWER_WHIP"
+        },
+        {
+          "level": 36,
+          "move": "SOLAR_BEAM"
+        }
+      ],
+      "egg": [
+        "CURSE",
+        "INGRAIN",
+        "PETAL_DANCE",
+        "TOXIC"
+      ],
+      "machine": [
+        {
+          "machine": "TM001",
+          "move": "TAKE_DOWN"
+        },
+        {
+          "machine": "TM002",
+          "move": "CHARM"
+        },
+        {
+          "machine": "TM007",
+          "move": "PROTECT"
+        },
+        {
+          "machine": "TM013",
+          "move": "ACID_SPRAY"
+        },
+        {
+          "machine": "TM020",
+          "move": "TRAILBLAZE"
+        },
+        {
+          "machine": "TM025",
+          "move": "FACADE"
+        },
+        {
+          "machine": "TM033",
+          "move": "MAGICAL_LEAF"
+        },
+        {
+          "machine": "TM045",
+          "move": "VENOSHOCK"
+        },
+        {
+          "machine": "TM047",
+          "move": "ENDURE"
+        },
+        {
+          "machine": "TM049",
+          "move": "SUNNY_DAY"
+        },
+        {
+          "machine": "TM056",
+          "move": "BULLET_SEED"
+        },
+        {
+          "machine": "TM057",
+          "move": "FALSE_SWIPE"
+        },
+        {
+          "machine": "TM066",
+          "move": "BODY_SLAM"
+        },
+        {
+          "machine": "TM070",
+          "move": "SLEEP_TALK"
+        },
+        {
+          "machine": "TM071",
+          "move": "SEED_BOMB"
+        },
+        {
+          "machine": "TM081",
+          "move": "GRASS_KNOT"
+        },
+        {
+          "machine": "TM085",
+          "move": "REST"
+        },
+        {
+          "machine": "TM088",
+          "move": "SWORDS_DANCE"
+        },
+        {
+          "machine": "TM103",
+          "move": "SUBSTITUTE"
+        },
+        {
+          "machine": "TM111",
+          "move": "GIGA_DRAIN"
+        },
+        {
+          "machine": "TM119",
+          "move": "ENERGY_BALL"
+        },
+        {
+          "machine": "TM130",
+          "move": "HELPING_HAND"
+        },
+        {
+          "machine": "TM137",
+          "move": "GRASSY_TERRAIN"
+        },
+        {
+          "machine": "TM146",
+          "move": "GRASS_PLEDGE"
+        },
+        {
+          "machine": "TM148",
+          "move": "SLUDGE_BOMB"
+        },
+        {
+          "machine": "TM159",
+          "move": "LEAF_STORM"
+        },
+        {
+          "machine": "TM168",
+          "move": "SOLAR_BEAM"
+        },
+        {
+          "machine": "TM171",
+          "move": "TERA_BLAST"
+        },
+        {
+          "machine": "TM175",
+          "move": "TOXIC"
+        },
+        {
+          "machine": "TM181",
+          "move": "KNOCK_OFF"
+        },
+        {
+          "machine": "TM193",
+          "move": "WEATHER_BALL"
+        },
+        {
+          "machine": "TM194",
+          "move": "GRASSY_GLIDE"
+        },
+        {
+          "machine": "TM204",
+          "move": "DOUBLE_EDGE"
+        },
+        {
+          "machine": "TM224",
+          "move": "CURSE"
+        }
+      ]
+    }
+  },
+  "evolutions": [
+    {
+      "species": "IVYSAUR",
+      "method": "LEVEL",
+      "level": 16
+    }
+  ]
 }
