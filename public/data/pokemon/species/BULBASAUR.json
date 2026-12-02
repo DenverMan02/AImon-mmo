@@ -24,7 +24,6 @@
   ],
   "baseStats": {
     "hp": 45,
-    "pp": 1234567,
     "attack": 49,
     "defense": 49,
     "specialAttack": 65,
